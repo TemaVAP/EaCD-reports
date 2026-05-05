@@ -1,7 +1,7 @@
 # Электроника и схемотехника — Лабораторные работы
 # Electronics and Circuit Design — Laboratory Works
 ---
-## RU
+## 📕RU
 
 Репозиторий содержит отчёты и исходный код к лабораторным работам по дисциплине «Электроника и схемотехника». Все проекты разработаны на языке Verilog для платы **Tang Nano 9K** (FPGA GW1NR-9) в среде **Gowin EDA**. Симуляция выполнялась с помощью **Icarus Verilog (iverilog/vvp)**, визуализация временных диаграмм — в **GTKWave**.
 
@@ -33,7 +33,7 @@ lab4/   — семисегментный индикатор (вывод «3364»
 
 ---
 
-## EN
+## 📘EN
 
 This repository contains reports and source code for laboratory assignments in the course **Electronics and Circuit Design**. All projects are written in Verilog for the **Tang Nano 9K** FPGA board (GW1NR-9) using **Gowin EDA**. Simulation was done with **Icarus Verilog (iverilog/vvp)** and waveforms were viewed in **GTKWave**.
 
